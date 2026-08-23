@@ -1,6 +1,7 @@
 {
   "C_Cpp.intelliSenseEngine": "default",
   "idf.extensionActivationMode": "always",
+<<<<<<< HEAD
   "cmake.configureOnOpen": false,
   "cmake.configureOnEdit": false,
   "cmake.automaticReconfigure": false,
@@ -19,6 +20,8 @@
       "inheritDefault": "hidden"
     }
   },
+=======
+>>>>>>> 23ea1a84 (Initial commit, sensor working)
   "idf.openOcdConfigs": [
     "board/esp32c6-builtin.cfg"
   ],
@@ -31,7 +34,11 @@
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
+<<<<<<< HEAD
     "--compile-commands-dir=c:\\Users\\thris\\esp_hid_device\\build"
+=======
+    "--compile-commands-dir=c:\\Users\\thris\\music_gesture_control\\build"
+>>>>>>> 23ea1a84 (Initial commit, sensor working)
   ],
   "idf.flashType": "JTAG"
 }
