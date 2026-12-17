@@ -318,10 +318,10 @@ void ble_hid_demo_task(void *pvParameters)
     while (1) {
         distance = get_distance();
         ESP_LOGI(TAG, "Skip the song");
-        if (distance < 30 && distance >= 0) {
+        if (distance < 80 && distance >= 0) {
             if(!objectDetected) {
                 esp_hidd_send_consumer_value(HID_CONSUMER_SCAN_NEXT_TRK, true);
-                vTaskDelay(500 / portTICK_PERIOD_MS);
+                vTaskDelay(100 / portTICK_PERIOD_MS);
                 esp_hidd_send_consumer_value(HID_CONSUMER_SCAN_NEXT_TRK, false);
                 objectDetected = true;
             }
@@ -330,7 +330,7 @@ void ble_hid_demo_task(void *pvParameters)
             objectDetected = false;
         }
         
-        vTaskDelay(1000 / portTICK_PERIOD_MS);
+        vTaskDelay(200 / portTICK_PERIOD_MS);
     }
 }
 #endif
